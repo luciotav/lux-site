@@ -194,6 +194,11 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 48px; flex-wrap: wrap; }
 .cta-band h2 { max-width: 720px; font-size: clamp(2rem, 3.6vw, 2.8rem); }
 
+.cta-actions { display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+.cta-direct { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.cta-link { color: rgba(255,255,255,0.85); font-size: 0.9rem; border-bottom: 1px solid var(--gold); padding-bottom: 2px; }
+.cta-link:hover { color: var(--gold); }
+
 /* Contato */
 .contact-form { display: grid; gap: 22px; }
 .contact-form label { display: grid; gap: 8px; font-size: 0.85rem; color: var(--navy); font-weight: 500; }

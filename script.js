@@ -1,6 +1,6 @@
 (() => {
   // Configuração — substitua pelo número real da Lux (DDI + DDD + número, só dígitos)
-  const WHATSAPP_NUMBER = "5500000000000";
+  const WHATSAPP_NUMBER = "5511985270510";
 
   const header = document.getElementById("header");
   const menuToggle = document.getElementById("menuToggle");
