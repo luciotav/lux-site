@@ -72,6 +72,26 @@
     });
   });
 
+  // Galeria de projetos — ampliar foto ao clicar
+  const lb = document.getElementById("lightbox");
+  if (lb) {
+    const lbImg = lb.querySelector("img"), lbCap = lb.querySelector("p");
+    const closeLb = () => { lb.hidden = true; document.body.style.overflow = ""; };
+    document.querySelectorAll(".feature-gallery figure").forEach((fig) => {
+      fig.setAttribute("tabindex", "0");
+      const open = () => {
+        const img = fig.querySelector("img");
+        lbImg.src = img.src; lbImg.alt = img.alt;
+        lbCap.textContent = fig.querySelector("figcaption")?.textContent || "";
+        lb.hidden = false; document.body.style.overflow = "hidden";
+      };
+      fig.addEventListener("click", open);
+      fig.addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+    });
+    lb.addEventListener("click", (e) => { if (e.target !== lbImg) closeLb(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !lb.hidden) closeLb(); });
+  }
+
   // Formulário de contato — valida e direciona ao WhatsApp com a mensagem pronta
   const form = document.getElementById("contactForm");
   const errorEl = document.getElementById("formError");
