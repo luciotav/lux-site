@@ -121,8 +121,10 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 
 /* 05 Segmentos */
 .segments { display: grid; gap: 0; border-top: 1px solid #d9d4c7; align-self: start; }
-.segments li { padding: 20px 0; border-bottom: 1px solid #d9d4c7; font-size: 1.1rem; font-weight: 400; color: var(--navy); display: flex; justify-content: space-between; }
-.segments li::after { content: "→"; color: var(--gold); }
+.segments li { padding: 24px 0 24px 28px; border-bottom: 1px solid #d9d4c7; position: relative; }
+.segments li::before { content: ""; position: absolute; left: 0; top: 34px; width: 12px; height: 1px; background: var(--gold); }
+.segments h3 { font-size: 1.1rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+.segments p { font-size: 0.95rem; color: #4a4a4a; line-height: 1.6; }
 
 /* 06 Metodologia */
 .method { display: grid; grid-template-columns: 1fr 1.3fr; gap: 80px; align-items: stretch; }
