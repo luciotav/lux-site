@@ -111,6 +111,10 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .signature { font-size: 1.1rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); font-weight: 500; }
 .gold-rule { width: 64px; height: 2px; background: var(--gold); margin: 32px 0; }
 
+.video-section { padding-top: 0; background: var(--white); }
+.video-frame { background: var(--navy); box-shadow: 0 30px 60px rgba(16,27,45,.18); }
+.video-frame video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--navy); }
+
 /* 04 Soluções */
 .solutions { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
 .solutions li { padding: 48px 36px 44px 0; border-bottom: 1px solid var(--line); }
